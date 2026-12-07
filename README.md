@@ -1,6 +1,7 @@
 Project Overview
 
 I used Microsoft Excel to analyze hospital data for patients with diabetes. My focus is on readmission, length of stay, laboratory testing, and medication usage. My goal is to show how a dashboard can be applied to a raw healthcare dataset to make patient care and hospital utilization patterns easier to understand.
+
 The 4 key areas of focus:
 
 •	Average Length of Stay by Age Group:
